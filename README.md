@@ -1,31 +1,33 @@
-# 👋 Hi, I'm Alex
+# Hi, I'm Alex
 
-**AI Automation Engineer** based in London, UK
+**Software Engineer** based in London, UK
 
-I build production-ready AI systems — chatbots, workflow engines, data pipelines, and LLM integrations.
+I build robust backends, automate complex workflows, and extract data from anywhere on the web. Available for remote contract work.
 
-## 🛠 What I Do
+## What I Do
 
-- **LLM Integration** — Multi-provider chatbot engines (OpenAI, Anthropic, Gemini, local models)
-- **AI Automation** — YAML-driven workflow engines with conditional routing and tool-use
-- **Data Pipelines** — Modular ETL frameworks for ML training data
-- **API Development** — FastAPI backends, REST APIs, webhook integrations
+- **Web Scraping & Data Extraction** - Scrapy, BeautifulSoup, Playwright, anti-bot bypass
+- **Automation & Bots** - CI/CD, scheduled pipelines, browser automation, task queues
+- **AI / LLM Integration** - OpenAI, Anthropic, LangChain, RAG, AI-powered tools
+- **API Development** - FastAPI, Flask, REST, GraphQL, third-party integrations
+- **DevOps & Cloud** - Docker, GitHub Actions, GCP, AWS, Linux
 
-## 📁 Featured Projects
+## Featured Projects
 
-- [**AI Chatbot Engine**](https://github.com/alexanderxfgl-bit/portfolio/tree/main/ai-chatbot-engine) — Multi-provider conversational AI with tool-use capabilities
-- [**AI Workflow Automation**](https://github.com/alexanderxfgl-bit/portfolio/tree/main/ai-workflow-automation) — YAML-driven AI workflow engine with LLM decision nodes
-- [**ML Data Pipeline**](https://github.com/alexanderxfgl-bit/portfolio/tree/main/ml-data-pipeline) — Modular ETL framework for ML training data
+- [**WebGrab**](https://github.com/alexanderxfgl-bit/webgrab) - Universal web fetcher with cascading fallback. Deployed as MCP server on GCP with auto-deploy via GitHub Actions
+- [**VBPCApy PR #57**](https://github.com/yoavram-lab/VBPCApy/pull/57) - Contribution to Variational Bayesian PCA library (merged)
+- [**EdgeChains PR #452**](https://github.com/arakoodev/EdgeChains/pull/452) - AWS Comprehend PII redaction utility ($50 bounty)
 
-## 🧰 Tech Stack
+## Tech Stack
 
-`Python` `FastAPI` `SQLAlchemy` `LiteLLM` `Pydantic` `pandas` `PyArrow` `Docker` `GitHub Actions`
+`Python` `FastAPI` `Flask` `Scrapy` `Playwright` `Docker` `GitHub Actions` `PostgreSQL` `Redis` `GCP` `AWS`
 
-## 📫 Contact
+## Contact
 
-- Email: alexanderxfgl@gmail.com
-- Portfolio: [alexanderxfgl-bit/portfolio](https://github.com/alexanderxfgl-bit/portfolio)
+- Website: [alex-smith.business](https://alex-smith.business)
+- Email: alex@alex-smith.business
+- GitHub: [alexanderxfgl-bit](https://github.com/alexanderxfgl-bit)
 
 ---
 
-*Open to freelance AI automation work. Let's build something.*
+Open to remote contract work. Fast delivery, clean code, real results.
